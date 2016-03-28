@@ -2,7 +2,7 @@ Things that can be done with 192.168.l.254
 
 Here are some things users can do with the IP address 192.168.l.254. 
 When a user enters this address over the web, he will be given access to his wireless router device. Whether it is wired or wireless router, he can make changes in the router settings and can make any repairs in the network connection issues. 
-After the user log into the router software successfully, he can make changes in security options, DNS, WLAN, WAN and <a href="https://en.wikipedia.org/wiki/Local_area_network">LAN</a> settings, network management and several other adjustments. He can accomplish all these changes by simply logging to the router account. 
+After the user log into the router software successfully, he can make changes in security options, DNS, WLAN, WAN and LAN settings, network management and several other adjustments. He can accomplish all these changes by simply logging to the router account. 
 If he does not like to use the same IP address, he can change the default IP address to another address to avoid conflicts in the address. 
 Even users can use this console software application to change the username or password. 
 Whatever be the changes you like to make, you need to know the username and password of your wired or wireless router.
